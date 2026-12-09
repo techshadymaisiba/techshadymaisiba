@@ -1,20 +1,21 @@
 # Hi, I'm Shadrack Maisiba 👋
 
-**Full-Stack Developer | Computer Science Student | Technology Enthusiast**
+## 👨‍💻 About Me
 
-I'm a Computer Science student at **Egerton University, Kenya**, passionate about building software, exploring emerging technologies and solving real-world problems through technology.
+I'm Shadrack Maisiba, a Computer Science student at **Egerton University, Kenya**, with a strong interest in software development and emerging technologies.
 
-I enjoy working across the software development stack, from backend development and database management to interactive frontend applications.
+I build applications across the full stack, working with Python, Java, C, C++, JavaScript, React, Django and SQL. I enjoy turning ideas into functional software, exploring new technologies and solving problems through code.
 
-## 🚀 About Me
+Beyond development, I'm interested in Cybersecurity, Artificial Intelligence, IoT and embedded systems.
 
-- 🎓 BSc Computer Science student at Egerton University.
-- 💻 Full-stack development enthusiast.
-- 🔐 Interested in Cybersecurity and Artificial Intelligence.
-- 🤖 Exploring IoT, embedded systems and intelligent applications.
-- 🌱 Constantly learning, experimenting and building.
-- 🤝 Open to collaborations and interesting tech projects.
+I believe in continuous learning, practical experimentation and building technology that makes a difference.
 
+- 🎓 BSc Computer Science — Egerton University
+- 💻 Full-Stack Development
+- 🔐 Cybersecurity & AI Enthusiast
+- 🤖 Exploring IoT and Embedded Systems
+- 🌍 Based in Kenya
+- 🤝 Open to collaboration and interesting projects
 ## 🛠️ Tech Stack
 
 **Programming Languages**
